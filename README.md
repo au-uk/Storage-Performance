@@ -1,6 +1,6 @@
 # share_benchmark.sh
 
-A single-file Bash tool that measures the performance of an **NFS** or **SMB** file share from a Linux client, using [fio](https://github.com/axboe/fio). It was written for testing Cohesity SmartFiles, but it works against any NFS or SMB mount.
+A single-file Bash tool that measures the performance of an **NFS** or **SMB** file share from a Linux client, using [fio](https://github.com/axboe/fio). It was written for testing against any NFS or SMB mount.
 
 It runs a fixed series of throughput, IOPS and latency tests, and saves everything to a timestamped results folder, so a run can be reviewed later, compared with other runs, or sent to someone else as a single archive.
 
